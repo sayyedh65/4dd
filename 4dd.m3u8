@@ -1,0 +1,43 @@
+﻿#EXTM3U8
+#EXTINF:-1,Tele Maroc
+https://raw.githubusercontent.com/ipstreet312/freeiptv/refs/heads/master/ressources/wld/tlma.m3u8
+#EXTINF:-1,Asil
+https://live.asil.tv/asiltv/index.m3u8
+#EXTINF:-1,Thaqafia Maghreb
+https://oppomu.serv00.net/maroo23/maarrabia.php?m3u8
+#EXTINF:-1,As Sahat
+https://assahat.b-cdn.net/Assahat/assahatobs/index.m3u8
+#EXTINF:-1,Maghreb 1
+https://xddrts.alwaysdata.net/maroo23/maaloula.php?m3u8
+#EXTINF:-1,Yemen Today
+https://video.yementdy.tv/hls/yementoday.m3u8
+#EXTINF:-1,tv9 Telemaremma Italy
+https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/6339ee65498e3ca8e75590daa7e447f5/source/index.m3u8
+#EXTINF:-1,Romania International
+https://viamotionhsi.netplus.ch/live/eds/tvrinternational/browser-HLS8/tvrinternational.m3u8
+#EXTINF:-1,TMN Chile
+https://v1.tustreaming.cl/tmntv/tracks-v1a1/mono.m3u8
+#EXTINF:-1,Sada Albalad Egypt
+https://raw.githubusercontent.com/fraudiay79/strm/refs/heads/main/platforms/links/elbaladtv.m3u8
+#EXTINF:-1,Luzhou China
+https://m3u8.channel.luzhoubs.com/nmip-media/channellive/channel106011/playlist.m3u8
+#EXTINF:-1,Nabaa
+http://31.14.40.237:1935/live/Nabaa/playlist.m3u8
+#EXTINF:-1,Beinsport France 1
+http://drmv3-m6.info:80/play/live.php?mac=00:1A:79:84:1A:60&stream=146116&extension=ts
+#EXTINF:-1,Beinsport France 2
+http://eagle2024.xyz:80/play/live.php?mac=00:1A:79:C1:E3:9A&stream=250663&extension=ts
+#EXTINF:-1,BRT 1 Cyprus
+https://spor.kuzeykibris.tv/m3u8/tv_brt1.m3u8
+#EXTINF:-1,BRT 2 Cyprus
+https://spor.kuzeykibris.tv/m3u8/tv_brt2.m3u8
+#EXTINF:-1,Canal Plus Sport
+http://eagle2024.xyz:80/play/live.php?mac=00:1A:79:BF:47:35&stream=250679&extension=ts
+#EXTINF:-1,Canal Sur Patagonia Chile
+https://v2.tustreaming.cl/fmarcoirirs/tracks-v1a1/mono.m3u8
+#EXTINF:-1,Konya ktv Turk
+https://cdn-ktvtv.yayin.com.tr/ktvtv/ktvtv/playlist.m3u8
+#EXTINF:-1,Love The Planet
+https://amg01821-lovetvchannels-lovetheplanetfrsamsung-samsungfr-hfam1.amagi.tv/playlist/amg01821-lovetvchannels-lovetheplanetfrsamsung-samsungfr/playlist.m3u8
+#EXTINF:-1,Silkway Kazakh
+https://raw.githubusercontent.com/ipstreet312/freeiptv/master/ressources/tur/silkway.m3u8
